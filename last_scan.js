@@ -1,2 +1,2 @@
-var last_scan = '2026-11-27';
-var num_odns = '1,406,662';
+var last_scan = '2026-12-04';
+var num_odns = '1,408,197';
